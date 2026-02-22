@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Activity 04 - Bootstrap Responsive Layout</title>
+  
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+  
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="bg-dark py-3">
+    <div class="container-fluid text-center">
+      <h1 class="text-danger font-weight-bold m-0 responsive-title">
+        "Responsive Layout"
+      </h1>
+      <p class="text-white m-0">Bootstrap 4 Framework</p>
+    </div>
+  </header>
+
+  <nav class="navbar navbar-expand-md navbar-dark bg-success sticky-top">
+    <div class="container-fluid">
+      <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#mainNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse justify-content-center" id="mainNav">
+        <div class="navbar-nav text-center">
+          <a class="nav-item nav-link active px-4" href="#">Home</a>
+          <a class="nav-item nav-link px-4" href="#">About</a>
+          <a class="nav-item nav-link px-4" href="#">Gallery</a>
+          <a class="nav-item nav-link px-4" href="#">Contact</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <div class="container-fluid my-4">
+    <div class="row justify-content-center">
+      
+      <div class="col-12 col-sm-6 col-md-4 custom-col-5 mb-4">
+        <div class="box h-100 shadow">
+          <img src="https://upload.wikimedia.org/wikipedia/en/5/59/Den_of_thieves_two_pantera_ver2.jpg" alt="Den of Thieves 2" class="img-fluid rounded mb-3">
+          <div class="link-stack">
+            <a href="https://en.wikipedia.org/wiki/Den_of_Thieves_2:_Pantera" target="_blank">Wikipedia</a>
+            <a href="https://www.rottentomatoes.com/m/den_of_thieves_2_pantera" target="_blank">Rotten Tomatoes</a>
+            <a href="https://www.youtube.com/watch?v=UIhtWpk5N2g" class="text-danger yt-btn" target="_blank">
+              <img src="https://upload.wikimedia.org/wikipedia/commons/4/42/YouTube_icon_%282013-2017%29.png" alt="YT"> Watch on YouTube
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-sm-6 col-md-4 custom-col-5 mb-4">
+        <div class="box h-100 shadow">
+          <img src="https://ledzepnews.com/wp-content/uploads/2024/11/BLZ-enlarged-691x1024.jpg" alt="Becoming Led Zeppelin" class="img-fluid rounded mb-3">
+          <div class="link-stack">
+            <a href="https://en.wikipedia.org/wiki/Becoming_Led_Zeppelin" target="_blank">Wikipedia</a>
+            <a href="https://www.metacritic.com/movie/becoming-led-zeppelin/" target="_blank">Metacritic</a>
+            <a href="https://www.youtube.com/watch?v=EDKC77QS8WM&list=PLrHu4ZrwVjcje-PUUK0C_hcF3ukbUflWg" class="text-danger yt-btn" target="_blank">
+              <img src="https://upload.wikimedia.org/wikipedia/commons/4/42/YouTube_icon_%282013-2017%29.png" alt="YT"> Watch on YouTube
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-sm-6 col-md-4 custom-col-5 mb-4">
+        <div class="box h-100 shadow">
+          <img src="https://preview.redd.it/first-poster-for-black-bag-v0-0pm7fqmkk5ge1.jpeg?width=1080&crop=smart&auto=webp&s=e9ccb5b719813f6fdceae719da3da8e51ad99349" alt="Black Bag" class="img-fluid rounded mb-3">
+          <div class="link-stack">
+            <a href="https://en.wikipedia.org/wiki/Black_Bag_(film)" target="_blank">Wikipedia</a>
+            <a href="https://www.rottentomatoes.com/m/black_bag" target="_blank">Rotten Tomatoes</a>
+            <a href="https://www.youtube.com/watch?v=Du0Xp8WX_7I" class="text-danger yt-btn" target="_blank">
+              <img src="https://upload.wikimedia.org/wikipedia/commons/4/42/YouTube_icon_%282013-2017%29.png" alt="YT"> Watch on YouTube
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-sm-6 col-md-4 custom-col-5 mb-4">
+        <div class="box h-100 shadow">
+          <img src="https://assets-in.bmscdn.com/iedb/movies/images/mobile/thumbnail/xlarge/loveyapa-et00427632-1738580822.jpg" alt="Loveyapa" class="img-fluid rounded mb-3">
+          <div class="link-stack">
+            <a href="https://en.wikipedia.org/wiki/Loveyapa" target="_blank">Wikipedia</a>
+            <a href="https://in.bookmyshow.com/movies/loveyapa/ET00427632" target="_blank">Book My Show</a>
+            <a href="https://www.youtube.com/watch?v=5JOvMP7PMow&list=RD5JOvMP7PMow&start_radio=1" class="text-danger yt-btn" target="_blank">
+              <img src="https://upload.wikimedia.org/wikipedia/commons/4/42/YouTube_icon_%282013-2017%29.png" alt="YT"> Watch on YouTube
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-sm-6 col-md-4 custom-col-5 mb-4">
+        <div class="box h-100 shadow">
+          <img src="https://resizing.flixster.com/DGOY7WPA7lnkDlRfxEBaXYCUJMo=/fit-in/352x330/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p21028964_v_v12_aa.jpg" alt="The Gardener" class="img-fluid rounded mb-3">
+          <div class="link-stack">
+            <a href="https://www.imdb.com/title/tt11217036/" target="_blank">IMDb</a>
+            <a href="https://www.rottentomatoes.com/m/the_gardener" target="_blank">Rotten Tomatoes</a>
+            <a href="https://www.youtube.com/watch?v=OW5ZaU93-As" class="text-danger yt-btn" target="_blank">
+              <img src="https://upload.wikimedia.org/wikipedia/commons/4/42/YouTube_icon_%282013-2017%29.png" alt="YT"> Watch on YouTube
+            </a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <footer class="bg-dark py-3 mt-auto">
+    <p class="text-danger text-center m-0 font-weight-bold">© 2026 Bella</p>
+  </footer>
+  
+  <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.min.js"></script>
+<script>
+    $(document).ready(function() {
+      $('.nav-link').on('click', function() {
+        // 1. Remove the 'active' class from all links
+        $('.nav-link').removeClass('active');
+        // 2. Add the 'active' class only to the one you just clicked
+        $(this).addClass('active');
+      });
+    });
+  </script>
+</body>
+</html>
